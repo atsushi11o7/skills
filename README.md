@@ -10,6 +10,7 @@ A personal collection of [Agent Skills](https://agentskills.io/specification), b
 | [`gh-pr-create`](skills/gh-pr-create) | Reviews the branch's diff and commit history against its base, drafts a PR title and body, confirms with you, then runs `gh pr create`. |
 | [`gh-issue-create`](skills/gh-issue-create) | Drafts a bug report, feature request, or task issue, confirms with you, then runs `gh issue create`. |
 | [`kaggle-competitions-submit`](skills/kaggle-competitions-submit) | Checks the submission file against the competition's requirements and today's submission count, drafts a submission message, confirms with you, then runs `kaggle competitions submit`. |
+| [`signate-submit`](skills/signate-submit) | Checks the submission file against the task's requirements, confirms the logged-in account and today's submission count with you, drafts a memo, then runs `signate submit`. |
 
 Where relevant, a skill checks the project's `AGENTS.md` (or `CLAUDE.md`) for project-specific conventions before falling back to its own defaults. None of them take an action that's hard to undo — pushing, posting, submitting — without showing you the result and confirming first.
 
